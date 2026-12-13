@@ -1,0 +1,17 @@
+# Environment variables
+.env
+**/.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+
+# OS & editor files
+.DS_Store
+
+# Temporary & backup files
+*.bak
+
+# ADK local session storage
+.adk/
